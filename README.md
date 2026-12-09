@@ -81,6 +81,12 @@ SwiftCart-Online-Retail-Analysis/
 - Feature engineering and evaluation
 - Final analytical findings and business recommendations
 
+## Project Notebooks
+
+- [Sprint 1 – Data Understanding and Cleaning](Sprint-1-Data-Cleaning/SwiftCart_Sprint1.ipynb)
+- [Sprint 2 – Exploratory Data Analysis](Sprint-2-Exploratory-Data-Analysis/SwiftCart_Sprint2.ipynb)
+- [Sprint 3 – Advanced Statistical Analysis](Sprint-3-Advanced-Analysis/SwiftCart_Sprint3.ipynb)
+
 ## Key Areas of Analysis
 
 - Customer purchasing patterns
@@ -101,4 +107,3 @@ This project helped develop practical experience in data cleaning, exploratory d
 Data Science Learner | Aspiring Data Analyst
 
 [GitHub Profile](https://github.com/Kalyanboga21)
-
